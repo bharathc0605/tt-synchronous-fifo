@@ -1,9 +1,9 @@
 # Tiny Tapeout project information
 project:  
-  title: "Synchronous FIFO Controller"
+  title: "8-bit Synchronous FIFO Controller with Threshold and Error Monitoring"
   author: "bharathc0605"
   discord:           # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description: "8-bit synchronous FIFO with full, empty and status flags"      # One line description of what your project does
+  description: "8-bit, 8-entry FIFO with threshold flags and overflow/underflow monitoring"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     100000000     # Clock frequency in Hz (or 0 if not applicable)
 
